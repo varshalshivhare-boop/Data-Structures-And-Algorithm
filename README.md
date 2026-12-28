@@ -37,6 +37,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -212,6 +213,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 | [0455-assign-cookies](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0455-assign-cookies) |
 | [0611-valid-triangle-number](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0611-valid-triangle-number) |
 | [0763-partition-labels](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0763-partition-labels) |
+| [1827-minimum-operations-to-make-the-array-increasing](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 ## Graph Theory
 |  |
