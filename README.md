@@ -117,6 +117,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 | [2269-find-the-k-beauty-of-a-number](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2409-count-days-spent-together](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2409-count-days-spent-together) |
 | [2427-number-of-common-factors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2427-number-of-common-factors) |
+| [2652-sum-multiples](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2652-sum-multiples) |
 ## Recursion
 |  |
 | ------- |
