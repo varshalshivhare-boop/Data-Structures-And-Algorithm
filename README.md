@@ -39,6 +39,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1390-four-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1390-four-divisors) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1911-maximum-alternating-subsequence-sum) |
@@ -117,6 +118,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 | [0509-fibonacci-number](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0556-next-greater-element-iii) |
 | [0973-k-closest-points-to-origin](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0973-k-closest-points-to-origin) |
+| [1390-four-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1492-the-kth-factor-of-n) |
 | [1518-water-bottles](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1518-water-bottles) |
 | [1952-three-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1952-three-divisors) |
@@ -369,12 +371,14 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 ## Prime Factorization
 |  |
 | ------- |
+| [1390-four-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1952-three-divisors) |
 ## Sieve Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
+| [1390-four-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1390-four-divisors) |
 | [1952-three-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1952-three-divisors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2523-closest-prime-numbers-in-range) |
 ## Euclidean Algorithm
