@@ -18,6 +18,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0219-contains-duplicate-ii) |
 | [0347-top-k-frequent-elements](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0347-top-k-frequent-elements) |
@@ -112,6 +113,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 | [0002-add-two-numbers](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0509-fibonacci-number) |
 | [0556-next-greater-element-iii](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0556-next-greater-element-iii) |
 | [0973-k-closest-points-to-origin](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0973-k-closest-points-to-origin) |
@@ -352,11 +354,13 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2427-number-of-common-factors) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1492-the-kth-factor-of-n) |
 | [1952-three-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2427-number-of-common-factors) |
@@ -368,6 +372,7 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/1952-three-divisors) |
 ## Euclidean Algorithm
 |  |
@@ -377,4 +382,12 @@ LeetCode problem solutions in C++ focused on DSA, problem-solving, and interview
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/2427-number-of-common-factors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/varshalshivhare-boop/Data-Structures-And-Algorithm/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
